@@ -1,0 +1,64 @@
+#root {
+    margin: 0 auto;
+    padding: 2rem;
+    text-align: center;
+}
+
+.tasklist-table {
+    table {
+        width: 100%;
+        .title {
+            width: 80%;
+        }
+        .priority {
+            width: 15%;
+        }
+        .completed {
+            width: 5%;
+        }
+        .actions {
+            width: 10%;
+        }
+        tr:has(input:checked) {
+            opacity: 0.4;
+        }
+    }
+}
+
+.task-input {
+    select {
+        width: 30%;
+    }
+}
+
+.filter-panel {
+    text-align: left;
+    margin-top: 10px;
+    h6 {
+        margin-bottom: 5px;
+    }
+    div[role="group"] {
+        align-items: end;
+    }
+}
+
+.stats-panel {
+    margin-top: 30px;
+    display: grid;
+    gap: 25px;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    h3 {
+        margin: 0;
+    }
+    .percent-complete {
+        grid-column: span 2;
+        text-align: left;
+    }
+    .panel {
+        background-color: var(--pico-form-element-background-color);
+        padding: 20px;
+        border: var(--pico-border-width) solid
+            var(--pico-form-element-border-color);
+        border-radius: var(--pico-border-radius);
+    }
+}
